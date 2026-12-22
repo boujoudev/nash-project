@@ -1,0 +1,7 @@
+cyclic_7
+cyclic_9
+cyclic_11
+cyclic_13
+cyclic_15
+blotto_3 (10x10)
+blotto_4 (15x15)
